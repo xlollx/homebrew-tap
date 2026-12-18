@@ -1,9 +1,9 @@
 cask "trackhop" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.4.2"
-  sha256 arm:   "97bfb7c7470551a9c74fbf907f876e5adb4ce775581342208c9117d8918d20b3",
-         intel: "92abe07408501cf5d7b35f41eeec633f46389e4b791c631834a730c4d0638ff1"
+  version "2.4.4"
+  sha256 arm:   "4f1eea1128a73844fb8afce8190d123946308322c121357fb590dda25bc1c052",
+         intel: "222f5fab7206673d5838ee6d6fedb6bb03e7b903665660c85957f5cb2c5224a5"
 
   url "https://github.com/xlollx/Trackhop/releases/download/server-v#{version}/Trackhop-Desktop-v#{version}-macos-#{arch}.dmg"
   name "Trackhop Desktop"
